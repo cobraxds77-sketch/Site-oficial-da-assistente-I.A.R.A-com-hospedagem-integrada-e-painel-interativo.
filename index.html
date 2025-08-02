@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>I.A.R.A IA 2025 - Sessões Automatizadas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background-color: black;
+      color: #00ffe0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    .botao {
+      background-color: #00ffe0;
+      color: black;
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    .ad-container {
+      margin: 30px auto;
+      max-width: 336px;
+    }
+  </style>
+
+  <!-- AdSense script com seu client ID -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-app-pub-5459705319674383" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <h1>I.A.R.A IA 2025 - Sessões Premium</h1>
+  <p>Sessão automatizada em andamento... Gerando receita com segurança.</p>
+
+  <!-- Bloco 1 -->
+  <div class="ad-container">
+    <ins class="adsbygoogle"
+         style="display:block; width:336px; height:280px;"
+         data-ad-client="ca-app-pub-5459705319674383"
+         data-ad-slot="2260456897"></ins>
+  </div>
+
+  <!-- Bloco 2 (exibe após 10 segundos) -->
+  <div class="ad-container" id="ad2" style="display:none;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-format="horizontal"
+         data-full-width-responsive="true"
+         data-ad-client="ca-app-pub-5459705319674383"
+         data-ad-slot="6760456899"></ins>
+  </div>
+
+  <!-- Bloco 3 (exibe após 20 segundos) -->
+  <div class="ad-container" id="ad3" style="display:none;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-format="autorelaxed"
+         data-ad-client="ca-app-pub-5459705319674383"
+         data-ad-slot="9860456890"></ins>
+  </div>
+
+  <!-- Bloco 4 (exibe após 30 segundos) -->
+  <div class="ad-container" id="ad4" style="display:none;">
+    <ins class="adsbygoogle"
+         style="display:inline-block; width:300px; height:600px"
+         data-ad-client="ca-app-pub-5459705319674383"
+         data-ad-slot="4460456893"></ins>
+  </div>
+
+  <!-- Bloco 5 (exibe após 40 segundos) -->
+  <div class="ad-container" id="ad5" style="display:none;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-format="auto"
+         data-full-width-responsive="true"
+         data-ad-client="ca-app-pub-5459705319674383"
+         data-ad-slot="9060456891"></ins>
+  </div>
+
+  <!-- Botão para iniciar sessão -->
+  <button class="botao" onclick="startIA()">Iniciar I.A.R.A Sessão</button>
+
+  <!-- Script de automação -->
+  <script>
+    let sessionCount = 1;
+    function startIA() {
+      alert('Sessão ' + sessionCount + ' iniciada. Blocos serão exibidos em sequência...');
+      (adsbygoogle = window.adsbygoogle || []).push({});
+
+      setTimeout(() => {
+        document.getElementById('ad2').style.display = 'block';
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      }, 10000);
+
+      setTimeout(() => {
+        document.getElementById('ad3').style.display = 'block';
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      }, 20000);
+
+      setTimeout(() => {
+        document.getElementById('ad4').style.display = 'block';
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      }, 30000);
+
+      setTimeout(() => {
+        document.getElementById('ad5').style.display = 'block';
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      }, 40000);
+
+      // Recarrega a sessão automaticamente após 5 minutos
+      setTimeout(() => {
+        location.reload();
+      }, 300000); // 5 minutos
+    }
+  </script>
+
+</body>
+</html>
